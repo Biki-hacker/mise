@@ -1,0 +1,6 @@
+{
+  "name": "Mise",
+  "description": "Your AI-powered daily kitchen planner. Tell us about your day, and we'll plan your meals, groceries, and budget instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
